@@ -1,0 +1,15 @@
+1. Created a next js project for full stack op
+
+2. design
+
+3. created a mongoDB db
+
+4. get connectString
+
+5. store that connectString in .env
+
+6. created a lib folder for handling mongoDB ops,
+    1. created a dbConfig file to config projet and db
+    2. create a model along with schema for connection
+
+7. created a api/notes/routes file for handling api
